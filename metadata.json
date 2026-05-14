@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Absensi Real-time",
+  "description": "Aplikasi absensi berbasis web dengan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
